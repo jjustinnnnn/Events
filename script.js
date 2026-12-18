@@ -948,18 +948,25 @@ function buildYearReview() {
     nightsByVenue[v] = nightsByVenue[v] || {};
     (nightsByVenue[v][r.Date] = nightsByVenue[v][r.Date] || []).push(norm(r.Artist));
   });
-  const topVenue = Object.entries(nightsByVenue)
-    .map(([v, nights]) => [v, Object.keys(nights).length])
-    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
+  const venueNights = Object.entries(nightsByVenue).map(([v, nights]) => [v, Object.keys(nights).length]);
+  const maxNights = Math.max(0, ...venueNights.map(([, n]) => n));
+  const topVenues = venueNights.filter(([, n]) => n === maxNights).map(([v]) => v).sort((a, b) => a.localeCompare(b));
+  const nightItems = venue => Object.entries(nightsByVenue[venue])
+    .sort((a, b) => parseFlexibleDate(a[0]) - parseFlexibleDate(b[0]))
+    .map(([date, artists]) => `<li><span class="review-li-main">${escapeHtml(shortDate({ Date: date }))}</span>
+      <span class="review-li-sub">${formatArtistList(artists, false)}</span></li>`).join('');
   let venueRow = '';
-  if (topVenue && topVenue[1] > 1) {
-    const [venue, nightCount] = topVenue;
-    const items = Object.entries(nightsByVenue[venue])
-      .sort((a, b) => parseFlexibleDate(a[0]) - parseFlexibleDate(b[0]))
-      .map(([date, artists]) => `<li><span class="review-li-main">${escapeHtml(shortDate({ Date: date }))}</span>
-        <span class="review-li-sub">${formatArtistList(artists, false)}</span></li>`).join('');
-    venueRow = reviewRow('reviewVenueDetail', 'Most visited', escapeHtml(venue), `${nightCount} nights`,
-      `Show the ${nightCount} nights at ${venue}`, `<ul class="review-list">${items}</ul>`);
+  if (topVenues.length && maxNights > 1) {
+    if (topVenues.length === 1) {
+      const venue = topVenues[0];
+      venueRow = reviewRow('reviewVenueDetail', 'Most visited', escapeHtml(venue), `${maxNights} nights`,
+        `Show the ${maxNights} nights at ${venue}`, `<ul class="review-list">${nightItems(venue)}</ul>`);
+    } else {
+      // A tie: say so, and list every venue that reached the top count
+      const detail = topVenues.map(v => `<div class="review-detail-title">${escapeHtml(v)}</div><ul class="review-list">${nightItems(v)}</ul>`).join('');
+      venueRow = reviewRow('reviewVenueDetail', 'Most visited', `${topVenues.length} venues`, `\u00b7 ${maxNights} nights each`,
+        `Show the ${topVenues.length} venues tied at ${maxNights} nights`, detail);
+    }
   }
 
   // New to you: artists and venues not seen before this year
