@@ -8,14 +8,14 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 10/02/2026,Harry Styles,Madison Square Garden,,,,Concert
 06/12/2026,INJI,Webster Hall,,,,Concert
 06/19/2026,La Cage Aux Folles,New York City Center,,,,Broadway
-07/08/2026,Sparklmami,Baby’s All Right,,,,Concert
+07/08/2026,Sparklmami,Baby's All Right,,,,Concert
 07/23/2026,Kurt Vile,Brooklyn Paramount,,,,Concert
 07/29/2026,The Lost Boys,Palace Theatre,,,,Broadway
 08/26/2026,Bruno Mars,MetLife Stadium,,,,Concert
-09/02/2026,Samara Joy,Central Park Summer Stage,Verve 70th Celebration - with Christian McBride,,,Concert
-09/02/2026,Mei Semones,Central Park Summer Stage,"Verve 70th Celebration - with aron!, and Liana Flores",,,Concert
+09/02/2026,Samara Joy,SummerStage in Central Park,Verve 70th Celebration - with Christian McBride,,,Concert
+09/02/2026,Mei Semones,SummerStage in Central Park,"Verve 70th Celebration - with aron!, and Liana Flores",,,Concert
 09/22/2026,She & Him,Town Hall,J101,,,Concert
-09/15/2026,Danny Elfman,Central Park Summer Stage,,,,Concert
+09/15/2026,Danny Elfman,SummerStage in Central Park,,,,Concert
 09/17/2026,Hayley Williams,Forest Hills Stadium,,,,Concert
 10/16/2026,Miley Cyrus,Hollywood Bowl,,,,Concert
 10/22/2026,isobel,"55-57 North 9th Street, Brooklyn 11249",,,,Concert
@@ -120,8 +120,8 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 11/15/2024,Nickel Creek,Barclays Center,,,,Concert
 11/15/2024,Lord Huron,Barclays Center,,,,Concert
 11/15/2024,Kacey Musgraves,Barclays Center,,,,Concert
-11/12/2024,Floweroflove,Baby’s Alright,,,,Concert
-11/12/2024,Rachel Bochner,Baby’s Alright,,,,Concert
+11/12/2024,Floweroflove,Baby's All Right,,,,Concert
+11/12/2024,Rachel Bochner,Baby's All Right,,,,Concert
 11/06/2024,Joel Sunny,Irving Plaza,,,,Concert
 10/22/2024,The Bruce Lee Band,Zepp Diver City,,,,Concert
 10/22/2024,The Suicide Machines,Zepp Diver City,,,,Concert
@@ -134,7 +134,7 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 09/21/2024,Broadway - Yellowface,Todd Haimes Theatre,,,,Broadway
 09/18/2024,Twenty One Pilots,Barclays Center,,,,Concert
 09/14/2024,The Killers,Forest Hills Stadium,,,,Concert
-09/11/2024,Flaming Lips,Madison Square Garden,,,,Concert
+09/11/2024,The Flaming Lips,Madison Square Garden,,,,Concert
 09/11/2024,Weezer,Madison Square Garden,,,,Concert
 09/10/2024,"Broadway - Oh, Mary!",Lyceum Theatre,,,,Broadway
 09/05/2024,Young The Giant,Madison Square Garden,,,,Concert
@@ -176,10 +176,10 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 11/29/2023,Doja Cat,Barclays Center,,,,Concert
 11/11/2023,The Front Bottoms,Terminal 5,,,,Concert
 11/11/2023,Slothrust,Terminal 5,,,,Concert
-11/11/2023,Durry,Bowery Ballroom,,,,Concert
+11/11/2023,DURRY,Bowery Ballroom,,,,Concert
 10/17/2023,Yonaka,Irving Plaza,,,,Concert
-10/06/2023,D4VD,Barclay's Center,,,,Concert
-10/06/2023,SZA,Barclay's Center,,,,Concert
+10/06/2023,D4VD,Barclays Center,,,,Concert
+10/06/2023,SZA,Barclays Center,,,,Concert
 10/03/2023,RAYE,Terminal 5,,,,Concert
 09/29/2023,CMAT,Baby's All Right,,,,Concert
 09/26/2023,Janelle Monae,Radio City Music Hall,,,,Concert
@@ -219,7 +219,7 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 05/11/2022,PUP,Terminal 5,,,,Concert
 05/06/2022,Rina Sawayama,Brooklyn Steel,,,,Concert
 04/26/2022,Olivia Rodrigo,Radio City Music Hall,,,,Concert
-04/19/2022,Lights,Irving Plaza,,,,Concert
+04/19/2022,LIGHTS,Irving Plaza,,,,Concert
 04/11/2022,Portugal. The Man,Madison Square Garden,,,,Concert
 04/11/2022,Alt-J,Madison Square Garden,,,,Concert
 04/09/2022,Slithrust,Elsewhere,,,,Concert
@@ -271,18 +271,18 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 02/06/2020,LIGHTS,Avant Gardner,,,,Concert
 02/06/2020,deadmau5,Avant Gardner,,,,Concert
 02/04/2020,SG Goodman,Rockwood Music Hall,,,,Concert
-01/29/2020,Madison Cunningham,Le Possion Rouge,,,,Concert
+01/29/2020,Madison Cunningham,Le Poisson Rouge,,,,Concert
 01/29/2020,Chad Lawson,VLG Lounge,,,,Concert
 01/03/2020,Television Skies,Arlene’s Grocery,Paul's band,,,Concert
 12/24/2019,Broadway - A Christmas Carol,Lyceum Theatre,,,,Broadway
 12/12/2019,The Raconteurs,The Republik,Hawaii show,,,Concert
 12/07/2019,She & Him,Kings Theatre,,,,Concert
-12/06/2019,Mumford & Sons,ALT 92.3 Not So Silent Night,Barclays Center,,,Concert
-12/06/2019,Vampire Weekend,ALT 92.3 Not So Silent Night,Barclays Center,,,Concert
-12/06/2019,Cage The Elephant,ALT 92.3 Not So Silent Night,Barclays Center,,,Concert
-12/06/2019,Jimmy Eat World,ALT 92.3 Not So Silent Night,Barclays Center,,,Concert
-12/06/2019,Judah & The Lion,ALT 92.3 Not So Silent Night,Barclays Center,,,Concert
-12/06/2019,SHAED,ALT 92.3 Not So Silent Night,Barclays Center,,,Concert
+12/06/2019,Mumford & Sons,Barclays Center,ALT 92.3 Not So Silent Night,,,Concert
+12/06/2019,Vampire Weekend,Barclays Center,ALT 92.3 Not So Silent Night,,,Concert
+12/06/2019,Cage The Elephant,Barclays Center,ALT 92.3 Not So Silent Night,,,Concert
+12/06/2019,Jimmy Eat World,Barclays Center,ALT 92.3 Not So Silent Night,,,Concert
+12/06/2019,Judah & The Lion,Barclays Center,ALT 92.3 Not So Silent Night,,,Concert
+12/06/2019,SHAED,Barclays Center,ALT 92.3 Not So Silent Night,,,Concert
 11/16/2019,The Ergs!,Brooklyn Bazaar,,,,Concert
 11/15/2019,Jon Batiste,Sirius XM,,,,Concert
 11/14/2019,mxmtoon,Rockwood Music Hall,,,,Concert
@@ -303,7 +303,7 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 09/25/2019,Janelle Monae,Pier 17,,,,Concert
 09/24/2019,Tegan and Sara,Murmrr Theatre,,,,Concert
 09/20/2019,Blink-182,Barclays Center,,,,Concert
-09/18/2019,PVRIS,Music Hall Of Williasmburg,,,,Concert
+09/18/2019,PVRIS,Music Hall of Williamsburg,,,,Concert
 09/18/2019,Tove Lo,Bowery Ballroom,,,,Concert
 09/12/2019,Illuminati Hotties,Terminal 5,,,,Concert
 09/12/2019,AJJ,Terminal 5,,,,Concert
@@ -317,14 +317,14 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 08/17/2019,Cage The Elephant,Forest Hills Stadium,,,,Concert
 08/17/2019,Spoon,Forest Hills Stadium,,,,Concert
 08/06/2019,Audrey,Slipper Room,,,,Concert
-07/31/2019,Lights,Bowery Ballroom,,,,Concert
+07/31/2019,LIGHTS,Bowery Ballroom,,,,Concert
 07/20/2019,Weird Al,Forest Hills Stadium,,,,Concert
 07/19/2019,Korinya,Triad Theatre,Gab's friend,,,Concert
 07/18/2019,Carly Rae Jepesen,Hammerstein Ballroom,,,,Concert
 06/26/2019,Lucius,Beacon Theatre,,,,Concert
 06/23/2019,Alec Benjamin,The Woodlands of Dover International Speedway,,,Firefly,Concert
 06/23/2019,Andrew McMahon,The Woodlands of Dover International Speedway,,,Firefly,Concert
-06/23/2019,Car Seat headrest,The Woodlands of Dover International Speedway,,,Firefly,Concert
+06/23/2019,Car Seat Headrest,The Woodlands of Dover International Speedway,,,Firefly,Concert
 06/23/2019,Death Cab For Cutie,The Woodlands of Dover International Speedway,,,Firefly,Concert
 06/23/2019,Half Alive,The Woodlands of Dover International Speedway,,,Firefly,Concert
 06/23/2019,Joywave,The Woodlands of Dover International Speedway,,,Firefly,Concert
@@ -342,11 +342,11 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 06/21/2019,SHAED,The Woodlands of Dover International Speedway,,,Firefly,Concert
 06/21/2019,X Ambasadors,The Woodlands of Dover International Speedway,,,Firefly,Concert
 06/18/2019,Billie Eilish,Pier 17,,,,Concert
-06/06/2019,Lily Allen,Randall's Island Park,,,Governors Ball,Concert
-06/03/2019,SHAED,Randall's Island Park,,,Governors Ball,Concert
-06/01/2019,Florence and the Machine,Randall's Island Park,,,Governors Ball,Concert
-06/01/2019,Kacey Musgraves,Randall's Island Park,,,Governors Ball,Concert
-06/01/2019,King Princess,Randall's Island Park,,,Governors Ball,Concert
+06/06/2019,Lily Allen,Randall’s Island Park,,,Governors Ball,Concert
+06/03/2019,SHAED,Randall’s Island Park,,,Governors Ball,Concert
+06/01/2019,Florence and the Machine,Randall’s Island Park,,,Governors Ball,Concert
+06/01/2019,Kacey Musgraves,Randall’s Island Park,,,Governors Ball,Concert
+06/01/2019,King Princess,Randall’s Island Park,,,Governors Ball,Concert
 05/30/2019,James Supercave,Music Hall of Williamsburg,,,,Concert
 05/30/2019,Mini Mansions,Music Hall of Williamsburg,,,,Concert
 05/26/2019,MARINA,Harvard Athletic Complex,,,Boston Calling,Concert
@@ -358,8 +358,8 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 05/24/2019,Tank And The Bangas,Harvard Athletic Complex,,,Boston Calling,Concert
 05/21/2019,Passion Pit,Pier 17,Manners 10th Anniversary,,,Concert
 05/18/2019,BTS,MetLife Stadium,,,,Concert
-05/17/2019,The Head and the Heart,Bowery Ballroom,,,,Concert
-05/14/2019,girl in red,Baby’s All Right,,,,Concert
+05/17/2019,The Head And The Heart,Bowery Ballroom,,,,Concert
+05/14/2019,girl in red,Baby's All Right,,,,Concert
 05/08/2019,Wallows,Irving Plaza,,,,Concert
 05/06/2019,Flora Cash,Irving Plaza,,,,Concert
 05/05/2019,Vampire Weekend,Webster Hall,,,,Concert
@@ -367,23 +367,23 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 04/21/2019,Allie X,Bowery Ballroom,,,,Concert
 04/15/2019,Madison Cunningham,Rockwood Music Hall,,,,Concert
 04/15/2019,Sammy Miller and the Congregation,Rockwood Music Hall,,,,Concert
-04/01/2019,Simple Creatures,Music Hall Of Williamsburg,,,,Concert
+04/01/2019,Simple Creatures,Music Hall of Williamsburg,,,,Concert
 03/18/2019,The Comet Is Coming,Mercury Lounge,,,,Concert
 03/12/2019,Weezer,Madison Square Garden,,,,Concert
 03/08/2019,Broadway - Be More Chill,Lyceum Theatre,,,,Broadway
 02/28/2019,Weezer,iHeart Radio,Black Album Release,,,Concert
 02/22/2019,Switchfoot,The Wellmont Theater,,,,Concert
-02/18/2019,Metric,King’s Theater,,,,Concert
-02/12/2019,Jeff Goldblum,Le Possion Rouge,,,,Concert
+02/18/2019,Metric,Kings Theatre,,,,Concert
+02/12/2019,Jeff Goldblum,Le Poisson Rouge,,,,Concert
 02/07/2019,Chris Farren,Bowery Ballroom,,,,Concert
 02/07/2019,Jeff Rosenstock,Bowery Ballroom,Live Album Taping,https://www.setlist.fm/setlist/jeff-rosenstock/2019/bowery-ballroom-new-york-ny-139525a5.html,,Concert
 01/25/2019,Spencer Ludwig,Freehold Brooklyn,Le Trumpet,,,Concert
-01/19/2019,Bishop Briggs,The Fourm,ALTer EGO,,,Concert
-01/19/2019,Muse,The Fourm,ALTer EGO,,,Concert
-01/19/2019,Rise Against,The Fourm,ALTer EGO,,,Concert
-01/19/2019,The Revialists,The Fourm,ALTer EGO,,,Concert
-01/19/2019,Twenty One Pilots,The Fourm,ALTer EGO,,,Concert
-01/19/2019,Weezer,The Fourm,ALTer EGO,,,Concert
+01/19/2019,Bishop Briggs,The Forum,ALTer EGO,,,Concert
+01/19/2019,Muse,The Forum,ALTer EGO,,,Concert
+01/19/2019,Rise Against,The Forum,ALTer EGO,,,Concert
+01/19/2019,The Revialists,The Forum,ALTer EGO,,,Concert
+01/19/2019,Twenty One Pilots,The Forum,ALTer EGO,,,Concert
+01/19/2019,Weezer,The Forum,ALTer EGO,,,Concert
 01/12/2019,Matt & Kim,Avant Gardner,Bluepoint IPA Event,,,Concert
 12/12/2018,Weezer,The Met Philly,,,,Concert
 12/04/2018,Haerts,Rough Trade,,,,Concert
@@ -395,8 +395,8 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 10/30/2018,Twenty One Pilots,Madison Square Garden,,,,Concert
 10/20/2018,Joywave,Warsaw,,,,Concert
 10/20/2018,Sir Sly,Warsaw,,,,Concert
-10/14/2018,Maroon 5,MSG,,,,Concert
-10/09/2018,Florence and the Machine,Barclays,,,,Concert
+10/14/2018,Maroon 5,Madison Square Garden,,,,Concert
+10/09/2018,Florence and the Machine,Barclays Center,,,,Concert
 10/08/2018,CYN,Terminal 5,,,,Concert
 10/08/2018,Years & Years,Terminal 5,,,,Concert
 10/06/2018,The Neighbourhood,Terminal 5,,,,Concert
@@ -419,8 +419,8 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 07/19/2018,Beck,Madison Square Garden,,,,Concert
 07/18/2018,Janelle Monae,The Theater at Madison Square Garden,,,,Concert
 07/09/2018,Phoenix,Brooklyn Steel,,,,Concert
-06/27/2018,Foster the People,Barclay's Center,,,,Concert
-06/27/2018,Paramore,Barclay's Center,,,,Concert
+06/27/2018,Foster the People,Barclays Center,,,,Concert
+06/27/2018,Paramore,Barclays Center,,,,Concert
 06/25/2018,The Naked and Famous,Le Poisson Rouge,,,,Concert
 06/23/2018,Tove Lo,Pier 57,Pride 2018,,,Concert
 06/18/2018,Andrea Bocelli,Capitol Studios,Album event for the release of Sì,,,Concert
@@ -462,9 +462,9 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 05/06/2018,Lizzo,Radio City Music Hall,,,,Concert
 05/02/2018,Middle Kids,Public Arts,Spotify Fan First Secret Show,,,Concert
 04/30/2018,Brian Newman,Le Poisson Rouge,Verve Records Showcase,,,Concert
-04/30/2018,Elena,Le Possion Rouge,Verve Records Showcase,,,Concert
-04/30/2018,Jon Batiste,Le Possion Rouge,Verve Records Showcase,,,Concert
-04/30/2018,Tank and the Bangas,Le Possion Rouge,Verve Records Showcase,,,Concert
+04/30/2018,Elena,Le Poisson Rouge,Verve Records Showcase,,,Concert
+04/30/2018,Jon Batiste,Le Poisson Rouge,Verve Records Showcase,,,Concert
+04/30/2018,Tank And The Bangas,Le Poisson Rouge,Verve Records Showcase,,,Concert
 04/29/2018,Andrew McMahon and the Wilderness,Irving Plaza,Acoustic Performance / Allen stone appearance,,,Concert
 04/25/2018,CYN,Bowery Ballroom,,,,Concert
 04/20/2018,Jeff Rosenstock,Warsaw,,,,Concert
@@ -478,8 +478,8 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 04/03/2018,Field Report,Bowery Ballroom,,,,Concert
 03/27/2018,MGMT,Sony Hall,First show at Sony Hall,,,Concert
 03/23/2018,Jack White,Warsaw,,,,Concert
-03/21/2018,"Jiji, Guitar",Le Possion Rouge,,,,Concert
-03/21/2018,Joep Beving,Le Possion Rouge,,,,Concert
+03/21/2018,"Jiji, Guitar",Le Poisson Rouge,,,,Concert
+03/21/2018,Joep Beving,Le Poisson Rouge,,,,Concert
 03/14/2018,Arcade Fire,Gramercy Theatre,Spotify Fan First,,,Concert
 03/08/2018,Thirdstory,Apple Store Williamsburg,,,,Concert
 03/06/2018,Lola Marsh,Rough Trade,,,,Concert
@@ -496,10 +496,10 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 01/26/2018,Portugal. The Man,MasterCard House,Grammy Event,,,Concert
 01/17/2018,Lullaby Project Celebration Concert,Carnegie Hall,,,,Concert
 01/14/2018,Passion Pit,Terminal 5,,,,Concert
-01/12/2018,Sons of Kemet,Le Possion Rouge,Impulse! Showcase at Winter JazzFest,,,Concert
-01/12/2018,Sullivan Fortner Trio,Le Possion Rouge,Impulse! Showcase at Winter JazzFest,,,Concert
+01/12/2018,Sons of Kemet,Le Poisson Rouge,Impulse! Showcase at Winter JazzFest,,,Concert
+01/12/2018,Sullivan Fortner Trio,Le Poisson Rouge,Impulse! Showcase at Winter JazzFest,,,Concert
 01/10/2018,The Wombats,Brooklyn Steel,,,,Concert
-01/09/2018,The Killers,Barclay's Center,,,,Concert
+01/09/2018,The Killers,Barclays Center,,,,Concert
 12/14/2017,Partner,Elsewhere,,,,Concert
 12/04/2017,Obliques,Elsewhere,,,,Concert
 11/30/2017,Nadine Sierra,The Greene Space,WQXR Show,,,Concert
@@ -508,18 +508,18 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 11/18/2017,Angus & Julia Stone,Public Arts,,,,Concert
 11/16/2017,Alex Lahey,Music Hall of Williamsburg,,,,Concert
 11/09/2017,LIGHTS,Samsung,,,,Concert
-11/08/2017,Tegan And Sara,Kings Theatre,The Con X Tour,,,Concert
+11/08/2017,Tegan and Sara,Kings Theatre,The Con X Tour,,,Concert
 11/07/2017,Tori Amos,Beacon Theatre,M&G,,,Concert
 11/03/2017,The Shins,Kings Theatre,,,,Concert
-10/28/2017,Tegan And Sara,Queen Elizabeth Theatre,Vancouver / The Con X Tour,,,Concert
-10/27/2017,Tegan And Sara,Moore Theatre,Seattle / The Con X Tour,,,Concert
+10/28/2017,Tegan and Sara,Queen Elizabeth Theatre,Vancouver / The Con X Tour,,,Concert
+10/27/2017,Tegan and Sara,Moore Theatre,Seattle / The Con X Tour,,,Concert
 10/19/2017,BORNS,Public Arts,,,,Concert
 10/19/2017,CYN,Public Arts,"Opening for: BORNS, first live show",,,Concert
 10/13/2017,Paperwhite,Mercury Lounge,Opener,,,Concert
 10/10/2017,LIGHTS,Terminal 5,Headliner: PRVIS,,,Concert
 10/10/2017,PVRIS,Terminal 5,Opener: LIGHTS,,,Concert
-10/07/2017,Weezer,Red Rocks,,,,Concert
-10/07/2017,X Ambassadors,Red Rocks,Opening for: Weezer,,,Concert
+10/07/2017,Weezer,Red Rocks Amphitheater,,,,Concert
+10/07/2017,X Ambassadors,Red Rocks Amphitheater,Opening for: Weezer,,,Concert
 10/05/2017,Glass Animals,Radio City Music Hall,,,,Concert
 09/28/2017,Harry Styles,Radio City Music Hall,,,,Concert
 09/25/2017,Coast Modern,Mercury Lounge,,,,Concert
@@ -527,13 +527,13 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 09/22/2017,Dua Lipa,Madison Square Garden,Opening for: Bruno Mars,,,Concert
 09/20/2017,Tove Stryke,Lazzoni Modern Furniture,Sofar Sounds,,,Concert
 09/19/2017,The Killers,Brooklyn Steel,SiriusXM - Wonderful Wonderful event,,,Concert
-09/16/2017,Foster The People,Citi Field,,,Meadows,Concert
+09/16/2017,Foster the People,Citi Field,,,Meadows,Concert
 09/16/2017,Red Hot Chili Peppers,Citi Field,,,Meadows,Concert
 09/16/2017,Weezer,Citi Field,,,Meadows,Concert
-09/15/2017,Middle Kids,Music Hall Of Williamsburg,,,,Concert
+09/15/2017,Middle Kids,Music Hall of Williamsburg,,,,Concert
 09/14/2017,Jay-Z,Citi Field,,,Meadows,Concert
 09/14/2017,Milky Chance,Citi Field,,,Meadows,Concert
-09/14/2017,Tegan And Sara,Citi Field,,,Meadows,Concert
+09/14/2017,Tegan and Sara,Citi Field,,,Meadows,Concert
 09/14/2017,Two Door Cinema Club,Citi Field,,,Meadows,Concert
 09/13/2017,Cold War Kids,SummerStage in Central Park,Opening for: Young The Giant,,,Concert
 09/13/2017,Young The Giant,SummerStage in Central Park,Opener: Cold War Kids,,,Concert
@@ -547,8 +547,8 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 08/02/2017,Fleet Foxes,Prospect Park Bandshell,BRIC Celebrate Brooklyn!,,,Concert
 08/01/2017,London Grammar,Brooklyn Steel,,,,Concert
 07/30/2017,Fleetwood Mac,Citi Field,Classic East,,,Concert
-07/30/2017,Glass Animals,Randall's Island Park,,,Panorama,Concert
-07/29/2017,Alt-J,Randall's Island Park,,,Panorama,Concert
+07/30/2017,Glass Animals,Randall’s Island Park,,,Panorama,Concert
+07/29/2017,Alt-J,Randall’s Island Park,,,Panorama,Concert
 07/27/2017,Regina Spektor,SummerStage in Central Park,,,,Concert
 07/15/2017,The Naked and Famous,Pier 36,Tour de Fat New York,,,Concert
 07/11/2017,New Politics,Hammerstein Ballroom,,,,Concert
@@ -568,11 +568,11 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 06/16/2017,Weezer,The Woodlands of Dover Motor Speedway,Firefly Music Fesival,https://www.setlist.fm/setlist/weezer/2017/the-woodlands-of-dover-international-speedway-dover-de-13e4ad81.html,Firefly,Concert
 06/06/2017,Cage The Elephant,iHeart Radio,Acoustic Performance for Unpeeled,,,Concert
 06/06/2017,Portugal. The Man,Terminal 5,,,,Concert
-06/03/2017,Phoenix,Randall's Island Park,,,Governors Ball,Concert
+06/03/2017,Phoenix,Randall’s Island Park,,,Governors Ball,Concert
 05/28/2017,Cage The Elephant,Harvard Athletic Complex,,,Boston Calling,Concert
 05/28/2017,Weezer,Harvard Athletic Complex,,https://www.setlist.fm/setlist/weezer/2017/harvard-athletic-complex-boston-ma-53e73775.html,Boston Calling,Concert
 05/27/2017,Oh Wonder,Harvard Athletic Complex,,,Boston Calling,Concert
-05/27/2017,Tegan And Sara,Harvard Athletic Complex,,,Boston Calling,Concert
+05/27/2017,Tegan and Sara,Harvard Athletic Complex,,,Boston Calling,Concert
 05/27/2017,Tkay Maidza,Harvard Athletic Complex,,,Boston Calling,Concert
 05/26/2017,Mumford & Sons,Harvard Athletic Complex,,,Boston Calling,Concert
 05/17/2017,A R I Z O N A,Gibson Room,Spotify Album Release Party,,,Concert
@@ -614,11 +614,11 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 10/15/2016,O Brother,Webster Hall,Opener,,,Concert
 09/28/2016,Jimmy Eat World,Sony Music Rooftop,,,,Concert
 09/26/2016,Brian Fallon,Terminal 5,,,,Concert
-07/06/2016,Kimbra,Le Possion Rouge,EXO-TECH feat. Kimbra + more,,,Concert
+07/06/2016,Kimbra,Le Poisson Rouge,EXO-TECH feat. Kimbra + more,,,Concert
 07/02/2016,Weezer,PNC Bank Arts Center,"Opener: Panic! At The Disco, Andrew McMahon in the Wilderness",,,Concert
-06/07/2016,Tegan and Sara,Rough Trade NYC,Acoustic Show,,,Concert
+06/07/2016,Tegan and Sara,Rough Trade,Acoustic Show,,,Concert
 04/30/2016,Jazzfest,Fair Grounds Race Course,,,,Concert
-04/25/2016,Bruce Springsteen,The Barclay's Center,"Played ""The River"" in full",,,Concert
+04/25/2016,Bruce Springsteen,Barclays Center,"Played ""The River"" in full",,,Concert
 04/18/2016,Magic Man,Webster Hall,,,,Concert
 04/18/2016,The Griswolds,Webster Hall,,,,Concert
 03/30/2016,Weezer,Warsaw,White Album release show,,,Concert
@@ -655,7 +655,7 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 09/13/2014,The Gaslight Anthem,PNC Bank Arts Center,"Opener: Against Me!, Jimmy Eat World",,,Concert
 09/04/2014,Bleachers,Webster Hall,Opener: Misterwives,,,Concert
 08/13/2014,Janelle Monae & Wondaland,Highline Ballroom,EEPHUS Tour Secret Show,,,Concert
-08/05/2014,Magic Man,Theater at The Garden,,,,Concert
+08/05/2014,Magic Man,The Theater at Madison Square Garden,,,,Concert
 08/05/2014,Panic! At The Disco,The Theater at Madison Square Garden,Opener: Walk The Moon,,,Concert
 08/05/2014,Walk The Moon,The Theater at Madison Square Garden,http://pancakesandwhiskey.com/2014/08/07/panic-at-the-disco-walk-the-moon-play-the-theater-at-msg/,,,Concert
 07/26/2014,Chris Farren,Brooklyn Bazaar,,,,Concert
@@ -708,7 +708,7 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 01/24/2013,Olly Murs,Irving Plaza,,,,Concert
 12/27/2012,Off Broadway,Mexicali Live,,,,Concert
 09/30/2012,Jack White,Radio City Music Hall,,,,Concert
-09/22/2012,Bruce Springsteen,Metlife Stadium,,,,Concert
+09/22/2012,Bruce Springsteen,MetLife Stadium,,,,Concert
 06/05/2012,The Temper Trap,Terminal 5,,,,Concert
 05/27/2012,The Arrogant Sons of Bitches,Warsaw,Reunion Show,,,Concert
 05/22/2012,Jack White,Roseland Ballroom,,,,Concert
@@ -717,8 +717,8 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 04/06/2012,Bruce Springsteen,Madison Square Garden,,,,Concert
 04/03/2012,Bruce Springsteen,Izod Center,,,,Concert
 03/20/2012,The Shins,The Ed Sullivan Theater,Live on Letterman,,,Concert
-12/10/2011,The Gaslight Anthem,Asbury Park Convention Center,Bruce Springsteen appearance,,,Concert
-10/26/2011,Foster The People,The Ed Sullivan Theater,Live On Letterman,,,Concert
+12/10/2011,The Gaslight Anthem,Asbury Park Convention Hall,Bruce Springsteen appearance,,,Concert
+10/26/2011,Foster the People,The Ed Sullivan Theater,Live On Letterman,,,Concert
 07/28/2011,The Flaming Lips,PNC Bank Arts Center,Co-Headline with Weezer,,,Concert
 07/28/2011,Weezer,PNC Bank Arts Center,Co-headline with The Flaming Lips,,,Concert
 06/16/2011,Glee,Izod Center,,,,Concert
@@ -740,7 +740,7 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 05/02/2010,MGMT,Meadowlands Sports Complex,,,Bamboozle,Concert
 05/01/2010,Weezer,Borgata,,,,Concert
 02/20/2010,New Found Glory,Starland Ballroom,Hit or Miss 10th Anniversary Show,,,Concert
-09/30/2009,Bruce Springsteen,Giants Staidum,"Last show Giants Stadium, Born To Run Night",,,Concert
+09/30/2009,Bruce Springsteen,Giants Stadium,"Last show Giants Stadium, Born To Run Night",,,Concert
 08/26/2009,Blink-182,PNC Bank Arts Center,Opener: Weezer,,,Concert
 08/26/2009,Weezer,PNC Bank Arts Center,Opening for: Blink-182,,,Concert
 04/03/2009,Brand New,Ramapo College,Bradley Center,,,Concert
@@ -789,7 +789,7 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 06/29/2005,Catch 22,Knitting Factory,,,,Concert
 06/03/2005,Mustard Plug,The Bloomfield Ave Cafe,,,,Concert
 05/06/2005,Goldfinger,Starland Ballroom,,,,Concert
-04/29/2005,Alkaline Trio,Asbury Park Convention Center,,,Bamboozle,Concert
+04/29/2005,Alkaline Trio,Asbury Park Convention Hall,,,Bamboozle,Concert
 02/12/2005,Streetlight Manifesto,Starland Ballroom,,,,Concert
 02/12/2005,Voodoo Glow Skulls,Starland Ballroom,,,,Concert
 01/07/2005,Rise Against,Starland Ballroom,,,,Concert
@@ -799,6 +799,6 @@ Date,Artist,Venue,Note,Setlist,Festival,Type
 03/19/2026,BENEE,Irving Plaza,,,,Concert
 03/13/2026,Más Trauma,Baker Falls,,,,Concert
 03/13/2026,Fallow Days,Baker Falls,,,,Concert
-12/28/2006,Catch-22,School of Rock,,,,Concert
+12/28/2006,Catch 22,School of Rock,,,,Concert
 12/28/2006,Patent Pending,School of Rock,,,,Concert
 12/28/2006,Whole Wheat Bread,School of Rock,,,,Concert

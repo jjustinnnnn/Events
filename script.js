@@ -790,6 +790,7 @@ function drawTimeline() {
   const place = (text, x, y, font, color, pad) => {
     ctx.font = font;
     const w = ctx.measureText(text).width;
+    x = Math.min(Math.max(x, w / 2), cssWidth - w / 2); // keep the label inside the canvas
     if (!fits(x, w, pad)) return;
     ctx.fillStyle = color;
     ctx.fillText(text, x, y);
@@ -813,6 +814,212 @@ function drawTimeline() {
     if (!(i === 0 || i === n - 1 || yr % 3 === 0)) return;
     place(String(yr), cx(i), yearY, '10px system-ui', '#667085', 4);
   });
+}
+
+/* ── Venue and artist name cleanup ──
+   The same place is often typed several ways (Barclays Center / Barclay's Center /
+   The Barclay's Center). Those are merged here, once, right after the CSV loads, so
+   search, Top 10, the hero count and venue cards all agree.
+   Automatic: case, straight vs curly apostrophes, a leading "The", "Summer Stage".
+   VENUE_ALIASES covers the judgment calls: left side is the cleaned-up variant,
+   right side is the venue it should count as. Delete a line to stop a merge. */
+const VENUE_ALIASES = {
+  'barclays': 'barclays center',
+  'red rocks': 'red rocks amphitheater',
+  'rough trade': 'rough trade nyc',
+  'blue note': 'blue note jazz club',
+  'summerstage': 'central park summerstage',
+  'summerstage in central park': 'central park summerstage',
+  // typos and short forms
+  'le possion rouge': 'le poisson rouge',
+  'lpr': 'le poisson rouge',
+  'music hall of williasmburg': 'music hall of williamsburg',
+  'babys alright': 'babys all right',
+  'msg': 'madison square garden',
+  'fourm': 'forum',
+  'giants staidum': 'giants stadium',
+  'asbury park convention center': 'asbury park convention hall',
+  'kings theater': 'kings theatre',
+  'theater at the garden': 'theater at madison square garden',
+};
+
+// Proper display name for a merged venue (used when the most common spelling isn't the right one)
+const VENUE_DISPLAY = {
+  'le poisson rouge': 'Le Poisson Rouge',
+  'music hall of williamsburg': 'Music Hall of Williamsburg',
+  'babys all right': "Baby's All Right",
+  'madison square garden': 'Madison Square Garden',
+  'forum': 'The Forum',
+  'giants stadium': 'Giants Stadium',
+  'asbury park convention hall': 'Asbury Park Convention Hall',
+  'kings theatre': 'Kings Theatre',
+  'theater at madison square garden': 'The Theater at Madison Square Garden',
+};
+
+function venueKey(name) {
+  const k = norm(name)
+    .toLowerCase()
+    .replace(/[’‘`']/g, '')
+    .replace(/^the\s+/, '')
+    .replace(/summer\s+stage/g, 'summerstage')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return VENUE_ALIASES[k] || k;
+}
+
+// Rewrites list[field] so every spelling of the same name becomes the one used most often
+function canonicalizeField(list, field, keyFn, display = {}) {
+  const spellings = {};
+  list.forEach(r => {
+    const v = norm(r[field]);
+    if (!v) return;
+    const k = keyFn(v);
+    spellings[k] = spellings[k] || {};
+    spellings[k][v] = (spellings[k][v] || 0) + 1;
+  });
+  const canonical = {};
+  Object.entries(spellings).forEach(([k, counts]) => {
+    canonical[k] = Object.entries(counts).sort((a, b) => b[1] - a[1] || b[0].length - a[0].length)[0][0];
+    if (display[k]) canonical[k] = display[k];
+  });
+  list.forEach(r => {
+    const v = norm(r[field]);
+    if (v) r[field] = canonical[keyFn(v)];
+  });
+}
+
+// Artists: ignore case, punctuation and a leading "The" (Lights / LIGHTS, Blink-182 / Blink 182)
+const artistKey = name => norm(name).toLowerCase().replace(/^the\s+/, '').replace(/[^a-z0-9]/g, '');
+
+function normalizeVenues(list) { canonicalizeField(list, 'Venue', venueKey, VENUE_DISPLAY); }
+function normalizeArtists(list) { canonicalizeField(list, 'Artist', artistKey); }
+
+/* ── Year in Review ──
+   Shown on Memories in December (this year) and January (last year).
+   Add ?review=2025 to the address to preview any year. */
+function buildYearReview() {
+  const panel = document.getElementById('reviewPanel');
+  if (!panel) return;
+
+  const now = new Date();
+  const forced = parseInt(new URLSearchParams(location.search).get('review'), 10);
+  const year = Number.isInteger(forced) ? forced
+    : now.getMonth() === 11 ? now.getFullYear()
+    : now.getMonth() === 0 ? now.getFullYear() - 1
+    : 0;
+  if (!year) return;
+
+  const yearOfRow = r => parseFlexibleDate(r.Date).getFullYear();
+  const dateOfRow = r => parseFlexibleDate(r.Date).getTime();
+  const past = rows.filter(r => isPastOrToday(r.Date));
+  const inYear = past.filter(r => yearOfRow(r) === year).sort((a, b) => dateOfRow(a) - dateOfRow(b));
+  if (!inYear.length) return;
+  const before = past.filter(r => yearOfRow(r) < year);
+  const prevCount = past.filter(r => yearOfRow(r) === year - 1).length;
+
+  const shortDate = r => parseFlexibleDate(r.Date).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  const place = r => norm(r.Festival) || norm(r.Venue);
+
+  // Headline numbers
+  const artistCount = new Set(inYear.map(r => norm(r.Artist))).size;
+  const venueCount = new Set(inYear.filter(r => !norm(r.Festival) && norm(r.Venue)).map(r => norm(r.Venue))).size;
+  const diff = prevCount ? inYear.length - prevCount : null;
+  const deltaText = diff === null ? ''
+    : diff === 0 ? `same as ${year - 1}`
+    : `${diff > 0 ? '+' : '\u2212'}${Math.abs(diff)} vs ${year - 1}`;
+
+  // Shows per month
+  const byMonth = Array(12).fill(0);
+  inYear.forEach(r => byMonth[parseFlexibleDate(r.Date).getMonth()]++);
+  const maxMonth = Math.max(...byMonth);
+  const peakMonth = byMonth.indexOf(maxMonth);
+  const monthNames = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const bars = byMonth.map((n, i) => {
+    const h = n ? Math.max(4, Math.round((n / maxMonth) * 56)) : 3;
+    return `<div class="review-bar-col${i === peakMonth ? ' peak' : ''}" title="${monthNames[i]}: ${n}">
+      <div class="review-bar-count">${n || ''}</div><div class="review-bar" style="height:${h}px"></div></div>`;
+  }).join('');
+  const letters = 'JFMAMJJASOND'.split('').map((l, i) => `<span class="${i === peakMonth ? 'peak' : ''}">${l}</span>`).join('');
+
+  // Most visited venue (by nights, festivals left out)
+  const nightsByVenue = {};
+  inYear.filter(r => !norm(r.Festival) && norm(r.Venue)).forEach(r => {
+    const v = norm(r.Venue);
+    nightsByVenue[v] = nightsByVenue[v] || {};
+    (nightsByVenue[v][r.Date] = nightsByVenue[v][r.Date] || []).push(norm(r.Artist));
+  });
+  const topVenue = Object.entries(nightsByVenue)
+    .map(([v, nights]) => [v, Object.keys(nights).length])
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
+  let venueRow = '';
+  if (topVenue && topVenue[1] > 1) {
+    const [venue, nightCount] = topVenue;
+    const items = Object.entries(nightsByVenue[venue])
+      .sort((a, b) => parseFlexibleDate(a[0]) - parseFlexibleDate(b[0]))
+      .map(([date, artists]) => `<li><span class="review-li-main">${escapeHtml(shortDate({ Date: date }))}</span>
+        <span class="review-li-sub">${formatArtistList(artists, false)}</span></li>`).join('');
+    venueRow = reviewRow('reviewVenueDetail', 'Most visited', escapeHtml(venue), `${nightCount} nights`,
+      `Show the ${nightCount} nights at ${venue}`, `<ul class="review-list">${items}</ul>`);
+  }
+
+  // New to you: artists and venues not seen before this year
+  const seenArtists = new Set(before.map(r => norm(r.Artist)));
+  const seenVenues = new Set(before.map(r => norm(r.Venue)).filter(Boolean));
+  const newArtists = [];
+  const newVenues = [];
+  inYear.forEach(r => {
+    const a = norm(r.Artist);
+    if (!seenArtists.has(a)) { seenArtists.add(a); newArtists.push(r); }
+    const v = norm(r.Venue);
+    if (v && !norm(r.Festival) && !seenVenues.has(v)) { seenVenues.add(v); newVenues.push(r); }
+  });
+  let newRow = '';
+  if (newArtists.length) {
+    const artistItems = newArtists.map(r => `<li><span class="review-li-main">${escapeHtml(r.Artist)}</span>
+      <span class="review-li-sub">${escapeHtml(place(r))} · ${escapeHtml(shortDate(r))}</span></li>`).join('');
+    const venueItems = newVenues.map(r => `<li><span class="review-li-main">${escapeHtml(r.Venue)}</span>
+      <span class="review-li-sub">${escapeHtml(shortDate(r))}</span></li>`).join('');
+    const detail = `<div class="review-detail-title">New artists</div><ul class="review-list">${artistItems}</ul>`
+      + (newVenues.length ? `<div class="review-detail-title">New venues</div><ul class="review-list">${venueItems}</ul>` : '');
+    const sub = newVenues.length ? `· ${newVenues.length} new venue${newVenues.length !== 1 ? 's' : ''}` : '';
+    newRow = reviewRow('reviewNewDetail', 'New to you', `${newArtists.length} artist${newArtists.length !== 1 ? 's' : ''}`, sub,
+      'Show new artists and venues', detail);
+  }
+
+  panel.innerHTML = `
+    <h2 class="review-title">${year} in Review</h2>
+    <div class="review-stats">
+      <div class="review-stat"><div class="review-stat-num">${inYear.length.toLocaleString()}</div>
+        <div class="review-stat-label">Shows</div>${deltaText ? `<div class="review-stat-delta">${deltaText}</div>` : ''}</div>
+      <div class="review-stat"><div class="review-stat-num">${artistCount.toLocaleString()}</div><div class="review-stat-label">Artists</div></div>
+      <div class="review-stat"><div class="review-stat-num">${venueCount.toLocaleString()}</div><div class="review-stat-label">Venues</div></div>
+    </div>
+    <div class="stats-col-title">Shows per month</div>
+    <div class="review-chart" role="img" aria-label="Shows per month in ${year}; busiest month was ${monthNames[peakMonth]} with ${maxMonth}">${bars}</div>
+    <div class="review-months" aria-hidden="true">${letters}</div>
+    ${venueRow || newRow ? `<div class="review-rows">${venueRow}${newRow}</div>` : ''}
+  `;
+
+  // Tapping anywhere on a row opens it (the round button already handles itself)
+  panel.addEventListener('click', e => {
+    if (e.target.closest('.ctrl-btn')) return;
+    e.target.closest('.review-row-head')?.querySelector('.ctrl-btn')?.click();
+  });
+
+  panel.hidden = false;
+}
+
+function reviewRow(id, label, value, sub, ariaLabel, detailHtml) {
+  return `<div class="review-row">
+    <div class="review-row-head">
+      <div class="review-row-text">
+        <div class="review-label">${escapeHtml(label)}</div>
+        <div class="review-value">${value}${sub ? ` <span class="review-sub">${escapeHtml(sub)}</span>` : ''}</div>
+      </div>
+      <button type="button" class="ctrl-btn" aria-expanded="false" aria-controls="${id}" aria-label="${escapeHtml(ariaLabel)}">⌄</button>
+    </div>
+    <div class="review-detail" id="${id}" hidden>${detailHtml}</div>
+  </div>`;
 }
 
 function buildTimeline() {
@@ -933,6 +1140,8 @@ function setView(view) {
   if (statsPanel) statsPanel.style.display = showHighlights ? '' : 'none';
   const timelinePanel = document.getElementById('timelinePanel');
   if (timelinePanel) timelinePanel.style.display = showHighlights ? '' : 'none';
+  const reviewPanel = document.getElementById('reviewPanel');
+  if (reviewPanel) reviewPanel.style.display = showHighlights ? '' : 'none';
   els.toggleHighlights.classList.toggle('active', showHighlights);
   els.toggleEvents.classList.toggle('active', !showHighlights);
   els.toggleTrack?.classList.toggle('right', !showHighlights);
@@ -1030,6 +1239,8 @@ async function main() {
 
   rows = Papa.parse(text, { header: true, skipEmptyLines: true }).data;
   rows = rows.filter(r => norm(r.Date) && norm(r.Artist) && lower(r.Type) !== 'broadway');
+  normalizeVenues(rows);
+  normalizeArtists(rows);
 
   const pastRows = rows.filter(r => isPastOrToday(r.Date));
   const pastOrTodayCount = pastRows.length;
@@ -1102,6 +1313,7 @@ async function main() {
   }
 
   buildTimeline();
+  buildYearReview();
   buildStats();
   buildFeatures();
   buildTabs();

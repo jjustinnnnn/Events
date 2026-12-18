@@ -192,6 +192,14 @@ input[type="search"] {
   width: 100%;
 }
 
+/* The page has its own clear button; hide the browser's built-in one so there aren't two */
+.search-input-wrap input[type="search"]::-webkit-search-cancel-button,
+.search-input-wrap input[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+
 .search-clear-btn {
   position: absolute;
   right: 10px;
@@ -900,6 +908,14 @@ select {
   line-height: 1.5;
 }
 
+/* The details panel already draws a divider; don't stack a second one under the timeline header */
+.details-content .tl-header:first-child,
+.details-content > :first-child > .tl-header:first-child {
+  border-top: none;
+  margin-top: 0;
+  padding-top: 0;
+}
+
 .meta-line {
   display: flex;
   flex-wrap: wrap;
@@ -1127,3 +1143,40 @@ select {
   overflow-wrap: anywhere;
   word-break: break-word;
 }
+
+
+/* ── Year in Review ── */
+.review-panel[hidden] { display: none; }
+.review-title { margin: 0 0 18px; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+.review-stats { display: flex; align-items: flex-start; margin-bottom: 22px; }
+.review-stat { flex: 1; min-width: 0; padding-left: 14px; border-left: 1px solid var(--line); }
+.review-stat:first-child { flex: 1.25; padding-left: 0; border-left: none; }
+.review-stat-num { font-size: 32px; font-weight: 700; line-height: 1; color: var(--text); }
+.review-stat:first-child .review-stat-num { color: var(--accent); }
+.review-stat-label { margin-top: 6px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.review-stat-delta { margin-top: 2px; font-size: 12px; color: var(--muted); }
+
+.review-chart { display: flex; align-items: flex-end; gap: 5px; height: 84px; padding-top: 4px; }
+.review-bar-col { flex: 1; min-width: 0; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+.review-bar-count { font-size: 11px; line-height: 1; margin-bottom: 3px; color: var(--muted); }
+.review-bar { width: 100%; border-radius: 3px; background: var(--accent); opacity: .3; }
+.review-bar-col.peak .review-bar { opacity: 1; }
+.review-bar-col.peak .review-bar-count { color: var(--accent); font-weight: 700; }
+.review-months { display: flex; gap: 5px; margin-top: 6px; }
+.review-months span { flex: 1; text-align: center; font-size: 11px; color: var(--muted); }
+.review-months span.peak { color: var(--accent); font-weight: 700; }
+
+.review-rows { margin-top: 20px; border-top: 1px solid var(--line); }
+.review-row { border-bottom: 1px solid var(--line); }
+.review-row:last-child { border-bottom: none; }
+.review-row-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; cursor: pointer; }
+.review-row-text { min-width: 0; }
+.review-label { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.review-value { margin-top: 3px; font-size: 16px; font-weight: 700; }
+.review-sub { font-size: 14px; font-weight: 400; color: var(--muted); }
+.review-detail { padding: 0 0 12px; }
+.review-detail-title { margin: 4px 0 8px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.review-detail-title:not(:first-child) { margin-top: 16px; }
+.review-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.review-li-main { display: block; font-size: 14px; font-weight: 700; }
+.review-li-sub { display: block; font-size: 13px; color: var(--muted); margin-top: 1px; }
